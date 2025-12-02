@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Artisanat AR",
+    "slug": "artisanat-ar",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES"
+      ],
+      "package": "com.artisanatar.app"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Autoriser l'accès à la caméra"
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Autoriser l'accès aux photos",
+          "savePhotosPermission": "Autoriser l'enregistrement"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Autoriser l'accès aux photos"
+        }
+      ]
+    ]
+  }
+}
